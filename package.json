@@ -17,7 +17,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "4.16.19",
+    "astro": "7.4.5",
     "@astrojs/check": "0.9.12"
   },
   "devDependencies": {
